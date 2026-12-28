@@ -1,0 +1,648 @@
+{
+  "original_application_and_test_file_count": 78,
+  "original_build_scripts": 2,
+  "all_original_bytes_exact": true,
+  "files": [
+    {
+      "path": "build.sh",
+      "bytes": 523,
+      "sha256": "e67b90c5cf9731072b8641d61c3b8382fc1b631cfa4aa8e4566d3cecbf4505d9"
+    },
+    {
+      "path": "src/app/deep303_engine.cpp",
+      "bytes": 38998,
+      "sha256": "1132f74d011617859a4b9bbb8317ebfd8eae08b5f3b3df6541ff4cb0fe269471"
+    },
+    {
+      "path": "src/app/deep303_engine.h",
+      "bytes": 5700,
+      "sha256": "131495c856c73570714d0fbdd8b8657f4dd212165fe1cc389db3e5256375c180"
+    },
+    {
+      "path": "src/app/gui_faceplate.cpp",
+      "bytes": 28965,
+      "sha256": "5e515f8ccfcbc28cea23ba241b153a76fce9e9cbc073d4cb4f339b5daad17338"
+    },
+    {
+      "path": "src/app/gui_faceplate.h",
+      "bytes": 7042,
+      "sha256": "b4ff99eaa045859753345e7fc144261cd46b20e30e0678fc8267417f86d12ed5"
+    },
+    {
+      "path": "src/app/refill.h",
+      "bytes": 668,
+      "sha256": "04ca5c10abf6612698d143ff4afda955c9b655d06f558e409762804566481c5d"
+    },
+    {
+      "path": "src/app/synth_voice.cpp",
+      "bytes": 9207,
+      "sha256": "41daff86b28b32ef51a546b187cd6696a1969e2ccde63abf96cc9b62d1c50ac1"
+    },
+    {
+      "path": "src/app/synth_voice.h",
+      "bytes": 3301,
+      "sha256": "79d872442ff4a94ee251b702fee5adca709f39065450db5c27a340897dd406fa"
+    },
+    {
+      "path": "src/app/wav_export.cpp",
+      "bytes": 14614,
+      "sha256": "25a0afe967ab52107828e706d16f25751909a09979515b6510a2b9187b3a2c5c"
+    },
+    {
+      "path": "src/app/wav_export.h",
+      "bytes": 3528,
+      "sha256": "73d198181d207a8cd5acda3753ef8e2fcace97a189ade9d382a97ea00fe21727"
+    },
+    {
+      "path": "src/app/waveout_driver.cpp",
+      "bytes": 11662,
+      "sha256": "0ddb52208edeea21837a7406a1600b36e65be9c7967b4ca4b0d983b001885c81"
+    },
+    {
+      "path": "src/app/waveout_driver.h",
+      "bytes": 3877,
+      "sha256": "5a54512c485dbf7f3de5a80f6b29a6c77b39f6cad30dd3fffc93b686111f0ce5"
+    },
+    {
+      "path": "src/app/win_main.cpp",
+      "bytes": 32126,
+      "sha256": "37e40a418c98b84d9f3c3990cd769f2d15aa64f676b8c33ca605526f9e9bfd01"
+    },
+    {
+      "path": "src/drums.h",
+      "bytes": 4440,
+      "sha256": "86ce413699820e766bc618a69ce38f52ed136ba261a4db52374e40b6ef77b43a"
+    },
+    {
+      "path": "src/dsp/accent_circuit.cpp",
+      "bytes": 2418,
+      "sha256": "ffef1cd6be2b8abe124ef029e745ccdbceb5a9c171c9fa6fae92cb802ff23a7b"
+    },
+    {
+      "path": "src/dsp/accent_circuit.h",
+      "bytes": 2942,
+      "sha256": "b37a8cc7df42e0b71eafa130483594d891e28d766632dfaa6aaf4eb5459a44e5"
+    },
+    {
+      "path": "src/dsp/dc_blocker.h",
+      "bytes": 2233,
+      "sha256": "1e8f7fdbeef6c7066415e9ea07a6ec3556acadcd58051c9debe9fb53ba48d8dc"
+    },
+    {
+      "path": "src/dsp/denormal_guard.h",
+      "bytes": 1847,
+      "sha256": "c11982241f60d4c8632f6b12ebc6ab17c43dec006ebed91ce24a2d09d71cdaf7"
+    },
+    {
+      "path": "src/dsp/diode_ladder_filter.cpp",
+      "bytes": 6285,
+      "sha256": "232db610fe4960db939bfc5f318989282a67127fbaa02bc2496fcf6f6e108ee1"
+    },
+    {
+      "path": "src/dsp/diode_ladder_filter.h",
+      "bytes": 3298,
+      "sha256": "901871c2c9a1a3b48f83d0b61508b02068685606a35fa6f167a904b763ddd538"
+    },
+    {
+      "path": "src/dsp/dsp_common.hpp",
+      "bytes": 2003,
+      "sha256": "d827f41f450a138681cb7eb3efd285c364abf5fc61c85d98b888d8e6412c9314"
+    },
+    {
+      "path": "src/dsp/overdrive.cpp",
+      "bytes": 2006,
+      "sha256": "dc5eec4b3b672be036907a71ba27ad501de443d6af7a423c6141830c2e7016b6"
+    },
+    {
+      "path": "src/dsp/overdrive.h",
+      "bytes": 1547,
+      "sha256": "858f28615fd5ec10d55ad81b1a70792ea0a4f53231ab7d83c03e1726c3b9e6ca"
+    },
+    {
+      "path": "src/dsp/slide_circuit.cpp",
+      "bytes": 2028,
+      "sha256": "5a06b02c770dff9f26a4ee2d5416cd0d90e51766e8601d9c9810a737390dc205"
+    },
+    {
+      "path": "src/dsp/slide_circuit.h",
+      "bytes": 2408,
+      "sha256": "d1128b31bb49839662f05521d0e529962d0f11cdde627e87d3a5f74ddb711905"
+    },
+    {
+      "path": "src/dsp/stereo_delay.cpp",
+      "bytes": 4247,
+      "sha256": "785df48c380c7220b9946d9557bb173f82d5d0af543da1be27d6923f5778e299"
+    },
+    {
+      "path": "src/dsp/stereo_delay.h",
+      "bytes": 2311,
+      "sha256": "7d1ce521f300871fa717a4610d2697f7393fd1871f7975469e0f8dc1c4868b87"
+    },
+    {
+      "path": "src/dsp/vco.cpp",
+      "bytes": 2894,
+      "sha256": "ed03f3c5e71d26f3e9ffd5ee106944b9571b48c0d58e9cc645cd4132762aae16"
+    },
+    {
+      "path": "src/dsp/vco.h",
+      "bytes": 1796,
+      "sha256": "ab542475682c8ba44cd340a9e43a88b70f1d8edc08924cd055674c0b454ba3b8"
+    },
+    {
+      "path": "src/impact.cpp",
+      "bytes": 13672,
+      "sha256": "a767472d32c596324988be6f5a3ad5c4c6d7ae125952d2f54a33f70dd523fb4e"
+    },
+    {
+      "path": "src/midi/midi_device_manager.cpp",
+      "bytes": 8523,
+      "sha256": "bf19361a921286de4ced57ac34a821ff82ac783a566a386908d608521b3a4ae6"
+    },
+    {
+      "path": "src/midi/midi_device_manager.h",
+      "bytes": 4813,
+      "sha256": "6c61e6ae4ca8652e52ed617b9c078804ee75528ecf32f15102be87212729b8be"
+    },
+    {
+      "path": "src/midi/midi_parser.cpp",
+      "bytes": 7173,
+      "sha256": "335e7e3a03e19ae1c144a54186dfbf487943927fc4615831de82b588bc1dc20b"
+    },
+    {
+      "path": "src/midi/midi_parser.h",
+      "bytes": 4664,
+      "sha256": "ff2b675087fb6c46f95fbe74a0bbcb2077e2f1de7da8f5ca29747ffa3b6fdb89"
+    },
+    {
+      "path": "src/pulse.h",
+      "bytes": 2225,
+      "sha256": "fd277e6ec590542a34d38c2905cc8e83d5f213dec566d4f842a4fe998dd8a182"
+    },
+    {
+      "path": "src/rt/messages.h",
+      "bytes": 3649,
+      "sha256": "6f12741ae39f08d20f2deb34a88ed243a905e4ce9fa8d3aef62a7870fcbb63e6"
+    },
+    {
+      "path": "src/rt/spsc_queue.h",
+      "bytes": 3729,
+      "sha256": "d1f6ca2b18101f2ee3de5faf3d25b304e6c8cdfc625a3f96883ba68effb7af8f"
+    },
+    {
+      "path": "src/rt/telemetry.h",
+      "bytes": 5839,
+      "sha256": "aa080ab5c6fa87e9fd543767d0219629a07594a655dab8191adf638144f7ef1f"
+    },
+    {
+      "path": "src/seq/edit_history.cpp",
+      "bytes": 1728,
+      "sha256": "dc60ab6b88ed8f7f4c23734dc3d1588498691c3e6cd0be4f0e74a650bdc30bc3"
+    },
+    {
+      "path": "src/seq/edit_history.h",
+      "bytes": 2004,
+      "sha256": "6e9945f33769aedad866dd5ead319fe8036eed03c9acf60f8b54cee4dae5a911"
+    },
+    {
+      "path": "src/seq/pattern.cpp",
+      "bytes": 1888,
+      "sha256": "3ccbafa2f2ab923936b164e3b127bcbe35b762c1de9aad4cda6faf7fb48806dd"
+    },
+    {
+      "path": "src/seq/pattern.h",
+      "bytes": 3244,
+      "sha256": "61e4a1dcee857264d3a47b4c5c2d29e6d2514ac1fccb77a1f173ce57893cf9aa"
+    },
+    {
+      "path": "src/seq/presets.cpp",
+      "bytes": 4209,
+      "sha256": "853d54fe739c2d973b216282c177909db9d157aa89f735d35ec914f63319e2fb"
+    },
+    {
+      "path": "src/seq/presets.h",
+      "bytes": 674,
+      "sha256": "b7ea2140bbeedce3347282a36c95121e2085cd60fa63294dc9c8c2f1020fd0ee"
+    },
+    {
+      "path": "src/seq/random_pattern.cpp",
+      "bytes": 2879,
+      "sha256": "2b57d718cf5b1575f70d89f7df68c8c7e41450f367a1bf143fb1d825180af1fe"
+    },
+    {
+      "path": "src/seq/random_pattern.h",
+      "bytes": 1311,
+      "sha256": "ee355bdb03f932cb007ff7179181a4f7268164123585ddb36ccf6d2f6984766b"
+    },
+    {
+      "path": "src/seq/tap_tempo.cpp",
+      "bytes": 2072,
+      "sha256": "7508fa2f4d91ed79a11d7e9ba070ba566a2fb9449b9eeef0864b125cc5d684e6"
+    },
+    {
+      "path": "src/seq/tap_tempo.h",
+      "bytes": 1720,
+      "sha256": "3bd2884b814c28d29cf6ec36aec3cd29f9e642ec7205017624e5d340e0da94fa"
+    },
+    {
+      "path": "src/seq/trigger_scheduler.cpp",
+      "bytes": 7918,
+      "sha256": "9dd522b4e579719b66d5d497c2213db8c532978cb1189e658fc97d4823e481ce"
+    },
+    {
+      "path": "src/seq/trigger_scheduler.h",
+      "bytes": 5510,
+      "sha256": "fc90843e64cb6d709dac617ec9cfa2edd3e1bf2a29b1623d65f8ad979a58d115"
+    },
+    {
+      "path": "src/voices/bass_drum.cpp",
+      "bytes": 9766,
+      "sha256": "bff4ad2698ea58224e87387d0c575a76d9041987f84cd3f59ce88a45c78cc62e"
+    },
+    {
+      "path": "src/voices/bass_drum.hpp",
+      "bytes": 3747,
+      "sha256": "f6e1a5bdfc4cec5b427d0ac0face8d6ecddbb6d33b24d7b9e9a07693107059c8"
+    },
+    {
+      "path": "src/voices/crash_cymbal.cpp",
+      "bytes": 2496,
+      "sha256": "b0f012bd97ed6eeda4183727384b3ae8528d9c5a4218c93eb62c5e8f3c386d59"
+    },
+    {
+      "path": "src/voices/crash_cymbal.hpp",
+      "bytes": 1654,
+      "sha256": "725690ab69ec2326a2b8af6127327147ab06ffbba69c7050a5e38326c1b17773"
+    },
+    {
+      "path": "src/voices/handclap.cpp",
+      "bytes": 8135,
+      "sha256": "3c0cd46c1f3e9bfa8a09d294a2c2338b514f935ea96f4fcb9ef574ea98c3ab35"
+    },
+    {
+      "path": "src/voices/handclap.hpp",
+      "bytes": 5754,
+      "sha256": "5659a1bd7237e9c9f72259efc066f103d152c54866030c34703fce9491cdc92a"
+    },
+    {
+      "path": "src/voices/hihat.cpp",
+      "bytes": 3444,
+      "sha256": "8c64168a23164fef4cf477934a582dab0dac11c83786beaabc87f42a850d90b5"
+    },
+    {
+      "path": "src/voices/hihat.hpp",
+      "bytes": 2820,
+      "sha256": "e397c6a7fcafa4ab0e12a3cd43bf297f9cdd5fefa1494466473d680c194cb10a"
+    },
+    {
+      "path": "src/voices/metallic_bank.cpp",
+      "bytes": 9253,
+      "sha256": "0d652987946b1e7d41d6cddae542b38bd7577a2f9af6dcbde6b699c6facb4c59"
+    },
+    {
+      "path": "src/voices/metallic_bank.hpp",
+      "bytes": 5120,
+      "sha256": "35fb4aa48c3b1949ed6cd900a5a17af9f82f0eebe7cde6b3be150bdbb0a7b344"
+    },
+    {
+      "path": "src/voices/ride_cymbal.cpp",
+      "bytes": 2472,
+      "sha256": "d0b88082bd62e65ea09af88540ceaedc911952a0169e059cde876a766c1dc81f"
+    },
+    {
+      "path": "src/voices/ride_cymbal.hpp",
+      "bytes": 1630,
+      "sha256": "f562c02b234698b3197e61d54243d9cb20f5dd227aff7847ec36f169f0fe5817"
+    },
+    {
+      "path": "src/voices/rimshot.cpp",
+      "bytes": 6684,
+      "sha256": "82e5554eb917933e16e887da1068e52def209a378a7db1799ec87641ea1af7c6"
+    },
+    {
+      "path": "src/voices/rimshot.hpp",
+      "bytes": 6533,
+      "sha256": "3bb0237d719ca9bbdf7b71162934a1ebb92071896d1726e0da396385298cd8bc"
+    },
+    {
+      "path": "src/voices/snare_drum.cpp",
+      "bytes": 7322,
+      "sha256": "977d01e353eb883e54649ed6eb90be961a0fc298c2000ddd1edea3df2a1bbcca"
+    },
+    {
+      "path": "src/voices/snare_drum.hpp",
+      "bytes": 5366,
+      "sha256": "4af10d97ad48e01109999481a459efad81125c219941b318fa5f71e28ec4245c"
+    },
+    {
+      "path": "src/voices/tom.cpp",
+      "bytes": 10919,
+      "sha256": "6eaa735bd37a2b34285e8d6dec6d4dc683a601f8fcdc4ea3bc46c3f277e9a5a9"
+    },
+    {
+      "path": "src/voices/tom.hpp",
+      "bytes": 4417,
+      "sha256": "dd59bdbafed2822573dd7d0e2c666bd10f21008b0dae783499d98677cf60bd0a"
+    },
+    {
+      "path": "src/voices/voice_common.hpp",
+      "bytes": 10078,
+      "sha256": "223f32fbfa2ff0e379c3e32eddb148a7d5ca7ff8caa437769d41c2ab9337dbbf"
+    },
+    {
+      "path": "src/voices/voice_factory.cpp",
+      "bytes": 2545,
+      "sha256": "c133175ef700090979d797c74e69479452b7eb43a4aa7e0e63b6d7576ff1380c"
+    },
+    {
+      "path": "src/voices/voice_factory.hpp",
+      "bytes": 4586,
+      "sha256": "68d8c1b454277d160d919528cae2a5a4bcc506a6a48f9dc769be120d151516f1"
+    },
+    {
+      "path": "src/voices/voice_ids.hpp",
+      "bytes": 3919,
+      "sha256": "4305bce38c17d1da07152acccad4e2ee0e75fd39504ffc112bff17a0d0ff01c3"
+    },
+    {
+      "path": "src/voices/voice_param_registry.cpp",
+      "bytes": 15136,
+      "sha256": "784e5e806f077266e768fac4c512c2b6a3c9a91bb9500da69854d0ea2288fb13"
+    },
+    {
+      "path": "src/voices/voice_param_registry.hpp",
+      "bytes": 4384,
+      "sha256": "b002efdd8073383edd9440f8c101a2aac968fff41857b25a22254a5797d61037"
+    },
+    {
+      "path": "test.sh",
+      "bytes": 566,
+      "sha256": "6e4589b1e4cbc09d9f19bf200feb2086ec64371607bc22b11e201ae4c27fadf5"
+    },
+    {
+      "path": "tests/cadence.cpp",
+      "bytes": 1900,
+      "sha256": "d59ef7a66463193d88fe9f97fe07ffc283cdefb7dc5af2d474d96a1f8a548e81"
+    },
+    {
+      "path": "tests/clock.cpp",
+      "bytes": 1812,
+      "sha256": "4f62a3f8a944ad18990ce7061a776bc07444fdb96f365e1546cdb049dba13765"
+    },
+    {
+      "path": "tests/deep303_tests.cpp",
+      "bytes": 17020,
+      "sha256": "6c20b056d650b5a77d410adf38d7b255e780ea16b5370e2c9cd6f9067a1cec9f"
+    },
+    {
+      "path": "tests/drift.cpp",
+      "bytes": 1614,
+      "sha256": "a578afe84056f9b1ca50144569587a4c0619ee1643eb005f661172c8e65dbc5d"
+    },
+    {
+      "path": "tests/recovery.cpp",
+      "bytes": 1242,
+      "sha256": "3a1bd64c163db52377debe7a788855c9e1a2c22cc180e9863c7cdc31be871d94"
+    }
+  ],
+  "accepted_binary_comparison": {
+    "Deep-303-Link-1.1.exe": {
+      "accepted_sha256": "bf6fe6a9ac22187cc3e17191bcfc55176f38d9d5103e00299fa554ee9546725c",
+      "rebuild_sha256": "526e249b64156f258c66ec2baa5d8e7a951753ed91c3664842b263d625e86ba6",
+      "same_size_bytes": 937472,
+      "changed_bytes": 20,
+      "outside_coff_timestamp_and_buildid": 0,
+      "identical_sections": [
+        ".text",
+        ".rdata",
+        ".data",
+        ".pdata",
+        ".tls",
+        ".reloc"
+      ],
+      "accepted_sections": {
+        ".text": {
+          "offset": 1024,
+          "size": 715264,
+          "virtual_size": 714934,
+          "virtual_address": 4096,
+          "sha256": "2fa2eb3edc2fa5554fb7ce0547721efd6c215908e60620661ccebd2e19a7aa91"
+        },
+        ".rdata": {
+          "offset": 716288,
+          "size": 175616,
+          "virtual_size": 175588,
+          "virtual_address": 720896,
+          "sha256": "2550f17cfb5470ab11ec97056ecca81fb2558f781314b43e7b9f5925d1fbbe1f"
+        },
+        ".buildid": {
+          "offset": 891904,
+          "size": 512,
+          "virtual_size": 102,
+          "virtual_address": 897024,
+          "sha256": "d3546a03dcb723e7a46c1880c25b02ce859977381f822fe56fbe29d7e97d7046"
+        },
+        ".data": {
+          "offset": 892416,
+          "size": 1536,
+          "virtual_size": 12544,
+          "virtual_address": 901120,
+          "sha256": "c5f03f8fe1ca6591e1af7ce74e0b7e2331eeab421f34fae35e35f8dc3b3b593f"
+        },
+        ".pdata": {
+          "offset": 893952,
+          "size": 35840,
+          "virtual_size": 35364,
+          "virtual_address": 917504,
+          "sha256": "d5972ed089d99cacaf7919b8f293429c95ac449016e62f9e6fcae9d598bb2eb1"
+        },
+        ".tls": {
+          "offset": 929792,
+          "size": 512,
+          "virtual_size": 32,
+          "virtual_address": 954368,
+          "sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+        },
+        ".reloc": {
+          "offset": 930304,
+          "size": 7168,
+          "virtual_size": 6800,
+          "virtual_address": 958464,
+          "sha256": "a59a64fcb038a086c934ea90a3ee4add3d155264e8d2b7fa27f5d21c926630e8"
+        }
+      },
+      "rebuild_sections": {
+        ".text": {
+          "offset": 1024,
+          "size": 715264,
+          "virtual_size": 714934,
+          "virtual_address": 4096,
+          "sha256": "2fa2eb3edc2fa5554fb7ce0547721efd6c215908e60620661ccebd2e19a7aa91"
+        },
+        ".rdata": {
+          "offset": 716288,
+          "size": 175616,
+          "virtual_size": 175588,
+          "virtual_address": 720896,
+          "sha256": "2550f17cfb5470ab11ec97056ecca81fb2558f781314b43e7b9f5925d1fbbe1f"
+        },
+        ".buildid": {
+          "offset": 891904,
+          "size": 512,
+          "virtual_size": 102,
+          "virtual_address": 897024,
+          "sha256": "6d7f7de7094c54b8060570f89cdc61ca09e3bcb15595fe0dca25e5cc4fe69082"
+        },
+        ".data": {
+          "offset": 892416,
+          "size": 1536,
+          "virtual_size": 12544,
+          "virtual_address": 901120,
+          "sha256": "c5f03f8fe1ca6591e1af7ce74e0b7e2331eeab421f34fae35e35f8dc3b3b593f"
+        },
+        ".pdata": {
+          "offset": 893952,
+          "size": 35840,
+          "virtual_size": 35364,
+          "virtual_address": 917504,
+          "sha256": "d5972ed089d99cacaf7919b8f293429c95ac449016e62f9e6fcae9d598bb2eb1"
+        },
+        ".tls": {
+          "offset": 929792,
+          "size": 512,
+          "virtual_size": 32,
+          "virtual_address": 954368,
+          "sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+        },
+        ".reloc": {
+          "offset": 930304,
+          "size": 7168,
+          "virtual_size": 6800,
+          "virtual_address": 958464,
+          "sha256": "a59a64fcb038a086c934ea90a3ee4add3d155264e8d2b7fa27f5d21c926630e8"
+        }
+      },
+      "private_path_secret_scan": "No regex matches for /home paths, Windows user paths, email, AWS-key or PEM private-key signals in original/rebuilt bytes; scan not exhaustive",
+      "release_binaries": "accepted originals, not rebuilt copies"
+    },
+    "Impact-909-Link-1.1.exe": {
+      "accepted_sha256": "a8f4de2e74b384df7b0706837f9b8dd37440f3871d9cef625da26c26683f0871",
+      "rebuild_sha256": "a65e11769f5cc91021e14b298eadeaf9d7ca58a48d943a5b74e5f8151a4cf903",
+      "same_size_bytes": 922624,
+      "changed_bytes": 20,
+      "outside_coff_timestamp_and_buildid": 0,
+      "identical_sections": [
+        ".text",
+        ".rdata",
+        ".data",
+        ".pdata",
+        ".tls",
+        ".reloc"
+      ],
+      "accepted_sections": {
+        ".text": {
+          "offset": 1024,
+          "size": 699392,
+          "virtual_size": 699158,
+          "virtual_address": 4096,
+          "sha256": "80320dd29b4301f1cfd881341b42a13417512ba66e19458fa6c04002ea5079c6"
+        },
+        ".rdata": {
+          "offset": 700416,
+          "size": 178176,
+          "virtual_size": 177808,
+          "virtual_address": 704512,
+          "sha256": "7e27c82fadfe16a156a6cd78d1d70eaa33030fb7d2cd10a4aecb279305400555"
+        },
+        ".buildid": {
+          "offset": 878592,
+          "size": 512,
+          "virtual_size": 104,
+          "virtual_address": 884736,
+          "sha256": "8be52824c31046c707608599008446b9b4daa89f838d60ce10a2a4a2dcc60303"
+        },
+        ".data": {
+          "offset": 879104,
+          "size": 1536,
+          "virtual_size": 12736,
+          "virtual_address": 888832,
+          "sha256": "0aaee93f452a288c2ca80b30ba06f83cdf79da61643acfa9fb87da0b2049346f"
+        },
+        ".pdata": {
+          "offset": 880640,
+          "size": 34304,
+          "virtual_size": 34080,
+          "virtual_address": 905216,
+          "sha256": "d2e378be22b94bb52b5c8468654b5fb74648f315a885fde8214dd6a963806b42"
+        },
+        ".tls": {
+          "offset": 914944,
+          "size": 512,
+          "virtual_size": 32,
+          "virtual_address": 942080,
+          "sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+        },
+        ".reloc": {
+          "offset": 915456,
+          "size": 7168,
+          "virtual_size": 7056,
+          "virtual_address": 946176,
+          "sha256": "6931d90124bafee414c54b4a859dd415074f829a4e214e4cea8a01b3382bc2ce"
+        }
+      },
+      "rebuild_sections": {
+        ".text": {
+          "offset": 1024,
+          "size": 699392,
+          "virtual_size": 699158,
+          "virtual_address": 4096,
+          "sha256": "80320dd29b4301f1cfd881341b42a13417512ba66e19458fa6c04002ea5079c6"
+        },
+        ".rdata": {
+          "offset": 700416,
+          "size": 178176,
+          "virtual_size": 177808,
+          "virtual_address": 704512,
+          "sha256": "7e27c82fadfe16a156a6cd78d1d70eaa33030fb7d2cd10a4aecb279305400555"
+        },
+        ".buildid": {
+          "offset": 878592,
+          "size": 512,
+          "virtual_size": 104,
+          "virtual_address": 884736,
+          "sha256": "e6de3342a0cd4d9432d8b0c37c543f87873b3e79806d646a870a875e61b9d5e0"
+        },
+        ".data": {
+          "offset": 879104,
+          "size": 1536,
+          "virtual_size": 12736,
+          "virtual_address": 888832,
+          "sha256": "0aaee93f452a288c2ca80b30ba06f83cdf79da61643acfa9fb87da0b2049346f"
+        },
+        ".pdata": {
+          "offset": 880640,
+          "size": 34304,
+          "virtual_size": 34080,
+          "virtual_address": 905216,
+          "sha256": "d2e378be22b94bb52b5c8468654b5fb74648f315a885fde8214dd6a963806b42"
+        },
+        ".tls": {
+          "offset": 914944,
+          "size": 512,
+          "virtual_size": 32,
+          "virtual_address": 942080,
+          "sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+        },
+        ".reloc": {
+          "offset": 915456,
+          "size": 7168,
+          "virtual_size": 7056,
+          "virtual_address": 946176,
+          "sha256": "6931d90124bafee414c54b4a859dd415074f829a4e214e4cea8a01b3382bc2ce"
+        }
+      },
+      "private_path_secret_scan": "No regex matches for /home paths, Windows user paths, email, AWS-key or PEM private-key signals in original/rebuilt bytes; scan not exhaustive",
+      "release_binaries": "accepted originals, not rebuilt copies"
+    }
+  },
+  "scope": "Original source copied from accepted Direct Link 1.1 pair; documentation/independent test added separately. Original firmware, DAW projects, archives, proprietary orchestration and customer files excluded."
+}

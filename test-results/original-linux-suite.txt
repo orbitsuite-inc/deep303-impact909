@@ -1,0 +1,13 @@
+Steps 1141, mismatched frames incl. edges 0
+11 voices, disconnect and stale clock checks passed
+A1 Acid House rendered 2048 samples peak=1.0460 rms=0.6293
+A2 Chicago Squelch rendered 2048 samples peak=1.0472 rms=0.6075
+A3 Berlin 303 rendered 2048 samples peak=1.0461 rms=0.5803
+A4 Hypnotic Arp rendered 2048 samples peak=1.0465 rms=0.6162
+saw: peak=1.0454 rms=0.6051
+square: peak=1.0528 rms=1.0475
+101 checks, 0 failures
+Linux shared-page simulation, 720 triggers, max post-join error 0.101 ms
+Mode 0, rate 25600 frames/s, measured 74.304 BPM, 74 steps
+Mode 1, rate 44100 frames/s, measured 128.000 BPM, 128 steps
+Mode 2, rate 44100 frames/s, measured 128.000 BPM, 128 steps

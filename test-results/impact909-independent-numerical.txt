@@ -1,0 +1,15 @@
+voice 0 peak 0.61690933 finite yes
+voice 1 peak 0.72694296 finite yes
+voice 2 peak 0.61690933 finite yes
+voice 3 peak 0.61690933 finite yes
+voice 4 peak 0.61690933 finite yes
+voice 5 peak 0.15347567 finite yes
+voice 6 peak 0.29194531 finite yes
+voice 7 peak 0.64483219 finite yes
+voice 8 peak 0.64897048 finite yes
+voice 9 peak 0.52388430 finite yes
+voice 10 peak 0.57382405 finite yes
+clock 60 bpm changes 32 maxerr 0.0000 samples
+clock 124 bpm changes 66 maxerr 0.6774 samples
+clock 300 bpm changes 159 maxerr 0.0000 samples
+42 checks, 0 failures

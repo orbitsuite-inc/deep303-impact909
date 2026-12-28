@@ -1,0 +1,40 @@
+{
+  "target": "Windows x64 (PE machine 0x8664)",
+  "language": "C++20",
+  "build": {
+    "ziglang": "0.14.1",
+    "wheel": "ziglang-0.14.1-py3-none-manylinux_2_12_x86_64.manylinux2010_x86_64.musllinux_1_1_x86_64.whl",
+    "sha256": "6eb9d4d759b292c83810dbee2e9e8e3fbfbf01d864e6e9811bae711fd74e1c2f",
+    "metadata": "https://pypi.org/pypi/ziglang/0.14.1/json",
+    "test_compiler": "GNU GCC 13.3.0"
+  },
+  "pe_imports_both": [
+    "ole32.dll",
+    "WINMM.dll",
+    "comdlg32.dll",
+    "GDI32.dll",
+    "USER32.dll",
+    "KERNEL32.dll",
+    "api-ms-win-crt-heap-l1-1-0.dll",
+    "api-ms-win-crt-math-l1-1-0.dll",
+    "api-ms-win-crt-runtime-l1-1-0.dll",
+    "api-ms-win-crt-stdio-l1-1-0.dll",
+    "api-ms-win-crt-string-l1-1-0.dll",
+    "api-ms-win-crt-environment-l1-1-0.dll",
+    "api-ms-win-crt-multibyte-l1-1-0.dll",
+    "api-ms-win-crt-private-l1-1-0.dll",
+    "api-ms-win-crt-locale-l1-1-0.dll",
+    "api-ms-win-crt-time-l1-1-0.dll",
+    "api-ms-win-crt-convert-l1-1-0.dll"
+  ],
+  "bundled_external_files": [],
+  "runtime_archive_build_cache_inventory": [
+    "c++.lib",
+    "c++abi.lib",
+    "unwind.lib",
+    "compiler_rt.lib",
+    "libmingw32.lib"
+  ],
+  "license_status": "MIT for OrbitSuite-authored source; upstream texts and conservative per-source attribution included. Exact linked-object membership is not established.",
+  "network_required_by_application": false
+}

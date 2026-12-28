@@ -1,0 +1,10 @@
+.venv/
+.zig-cache/
+zig-cache/
+zig-out/
+__pycache__/
+*.obj
+*.o
+*.pdb
+*.exe
+*.zip
